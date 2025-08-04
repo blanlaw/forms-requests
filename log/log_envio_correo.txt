@@ -1,0 +1,57 @@
+[2025-07-25 09:50:24]  Datos guardados correctamente, enviando correo...
+[2025-07-25 09:50:24]  Resultado inválido de sendImmediate():
+string(1) "F"
+
+
+[2025-07-25 09:56:31]  Resultado inválido de sendImmediate():
+int(459321)
+
+[2025-07-25 10:30:41]  Datos guardados correctamente, enviando correo...
+[2025-07-25 10:30:41]  Resultado inválido de sendImmediate():
+int(459322)
+
+[2025-07-25 10:34:56]  Datos guardados correctamente, enviando correo...
+[2025-07-25 10:34:56]  Resultado inválido de sendImmediate():
+int(459323)
+
+[2025-07-25 10:37:00]  Datos guardados correctamente, enviando correo...
+[2025-07-25 10:37:00]  Resultado inválido de sendImmediate():
+int(459324)
+
+[2025-07-25 10:37:06]  Datos guardados correctamente, enviando correo...
+[2025-07-25 10:37:06]  Resultado inválido de sendImmediate():
+int(459325)
+
+[2025-07-25 10:39:06]  Datos guardados correctamente, enviando correo...
+[2025-07-25 10:39:07]  Resultado inválido de sendImmediate():
+string(1) "Y"
+
+[2025-07-25 10:43:38]  Datos guardados correctamente, enviando correo...
+[2025-07-25 10:44:20]  Datos guardados correctamente, enviando correo...
+[2025-07-25 10:44:21] ❌ Resultado inesperado:
+string(1) "Y"
+
+[2025-07-25 10:45:00]  Datos guardados correctamente, enviando correo...
+[2025-07-25 10:45:01] ❌ Resultado inesperado:
+string(1) "Y"
+
+[2025-07-25 10:47:53]  Datos guardados correctamente, enviando correo...
+[2025-07-25 10:47:54] ❌ Resultado inesperado:
+string(1) "Y"
+
+[2025-07-25 17:11:24]  Datos guardados correctamente, enviando correo...
+[2025-07-25 17:11:25] ❌ Resultado inesperado:
+string(1) "Y"
+
+[2025-07-26 09:08:40]  Datos guardados correctamente, enviando correo...
+[2025-07-26 09:08:41] ❌ Resultado inesperado:
+string(1) "Y"
+
+[2025-07-26 11:12:31]  Datos guardados correctamente, enviando correo...
+[2025-07-26 11:12:32] ❌ Resultado inesperado:
+string(1) "Y"
+
+[2025-07-30 01:44:54]  Datos guardados correctamente, enviando correo...
+[2025-07-30 01:44:55] ❌ Resultado inesperado:
+string(1) "Y"
+

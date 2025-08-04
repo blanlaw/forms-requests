@@ -1,0 +1,862 @@
+/* Reset y configuración base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  /*/ background: #ffffff; */
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Contenedor principal del formulario */
+.form-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(26, 95, 95, 0.15);
+  overflow: hidden;
+  border: 2px solid #e1e8ed;
+}
+
+/* Header con logo */
+.logo-container {
+  background: #ffffff;
+  padding: 30px;
+  text-align: center;
+  border-bottom: 3px solid #e1e8ed;
+}
+
+.logo-vitain {
+  color: #1a5f5f;
+}
+
+.main-text {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-transform: lowercase;
+  letter-spacing: 2px;
+  color: #1a5f5f;
+  position: relative;
+  display: inline-block;
+}
+
+.main-text::after {
+  content: "in";
+  background: #8bc34a;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin-left: 5px;
+  font-size: 0.8em;
+  vertical-align: top;
+  display: inline-block;
+  font-weight: 600;
+}
+
+.sub-text {
+  font-size: 1rem;
+  margin-top: 10px;
+  opacity: 0.8;
+  color: #1a5f5f;
+  text-transform: uppercase;
+  letter-spacing: 8px;
+  font-weight: 500;
+}
+
+/* Título del formulario */
+.form-title {
+  text-align: center;
+  color: #333;
+  margin: 30px 0;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+/* Contenido del formulario */
+.form-content {
+  padding: 0 40px 40px;
+}
+
+/* Sistemas de grillas para layout horizontal */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.form-grid-full {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+/* Grupos de campos */
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Etiquetas */
+.form-label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.required {
+  color: #e74c3c;
+}
+
+/* Campos de entrada y selects */
+.form-input,
+.form-select {
+  padding: 12px 15px;
+  border: 2px solid #e1e8ed;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.form-input:focus,
+.form-select:focus {
+  outline: none;
+  border-color: #1a5f5f;
+  box-shadow: 0 0 0 3px rgba(26, 95, 95, 0.1);
+}
+
+/* Campos de solo lectura */
+.readonly-box {
+  padding: 12px 15px;
+  background: #f8f9fa;
+  border: 2px solid #e1e8ed;
+  border-radius: 10px;
+  color: #666;
+  font-size: 1rem;
+}
+
+/* Texto de ayuda */
+.form-helper {
+  font-size: 0.85rem;
+  color: #666;
+  margin-top: 5px;
+}
+
+/* Botón de enlace */
+.link-button {
+  display: inline-block;
+  background: #8bc34a;
+  color: white;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.link-button:hover {
+  background: #7cb342;
+}
+
+/* Sección de recursos */
+.recurso-section {
+  grid-column: 1 / -1;
+}
+
+.recurso-input-container {
+  width: 100%;
+}
+
+/* TABLA DE RECURSOS - MEJORAS RESPONSIVE */
+.form-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: auto;
+  margin-bottom: 15px;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.form-table th {
+  background: linear-gradient(135deg, #1a5f5f 0%, #2c7a7a 100%);
+  color: white;
+  text-align: center;
+  padding: 12px 10px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid #8bc34a;
+}
+
+.form-table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #e1e8ed;
+  font-size: 0.9rem;
+  vertical-align: middle;
+}
+
+.form-table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.form-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Columna de cantidad - mejorada para responsive */
+.celda-cantidad {
+  transition: all 0.3s ease;
+}
+
+.celda-cantidad input {
+  width: 70px;
+  padding: 6px 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+/* Cuando se oculta la columna cantidad */
+#columna-cantidad[style*="display: none"] {
+  display: none !important;
+  width: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.celda-cantidad[style*="display: none"] {
+  display: none !important;
+  width: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* Botones */
+.btn-buscar-recurso {
+  background: linear-gradient(135deg, #8bc34a 0%, #7cb342 100%);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.btn-buscar-recurso:hover {
+  background: linear-gradient(135deg, #7cb342 0%, #689f38 100%);
+}
+
+/* Botón de envío */
+.submit-button {
+  width: 100%;
+  background: linear-gradient(135deg, #8bc34a, #7cb342);
+  color: white;
+  border: none;
+  padding: 18px;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 20px;
+}
+
+.submit-button:hover {
+  background: linear-gradient(135deg, #7cb342, #689f38);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(139, 195, 74, 0.3);
+}
+
+/* ===== POPUP DE RECURSOS ===== */
+.popup-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  backdrop-filter: blur(5px);
+}
+
+.popup-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 600px;
+  max-height: 80vh;
+  overflow: hidden;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+}
+
+.popup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: #1a5f5f;
+  color: white;
+}
+
+.popup-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.popup-close {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s ease;
+}
+
+.popup-close:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Búsqueda en popup */
+.search-container {
+  position: relative;
+  padding: 20px;
+  background: #f8f9fa;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px 15px 12px 45px;
+  border: 2px solid #e1e8ed;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #1a5f5f;
+}
+
+.search-icon {
+  position: absolute;
+  left: 35px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #666;
+  font-size: 1.1rem;
+}
+
+/* Lista de recursos en popup */
+.recursos-list {
+  max-height: 400px;
+  overflow-y: auto;
+  padding: 0 20px 20px;
+}
+
+.recursos-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.recursos-list::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.recursos-list::-webkit-scrollbar-thumb {
+  background: #1a5f5f;
+  border-radius: 3px;
+}
+
+.recurso-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border: 1px solid #e1e8ed;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.recurso-item:hover {
+  background: #f8f9fa;
+  border-color: #1a5f5f;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.recurso-nombre {
+  font-weight: 600;
+  color: #333;
+  font-size: 1rem;
+}
+
+.recurso-categoria {
+  color: #666;
+  font-size: 0.9rem;
+  margin-top: 2px;
+}
+
+.recurso-codigo_s10 {
+  color: #666;
+  font-size: 0.9rem;
+  margin-top: 2px;
+}
+
+.no-results {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+  font-style: italic;
+  font-size: 1.1rem;
+}
+
+/* ===== ESTILOS MEJORADOS PARA SECCIONES AGRUPADAS ===== */
+
+/* Secciones principales */
+.section {
+  margin-bottom: 25px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05), 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.section:hover {
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1), 0 4px 6px rgba(0, 0, 0, 0.05);
+  transform: translateY(-2px);
+}
+
+.section-header {
+  background: linear-gradient(135deg, #1a5f5f 0%, #2c7a7a 100%);
+  color: white;
+  padding: 18px 40px;
+  font-weight: 600;
+  font-size: 1.05rem;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  position: relative;
+  border-bottom: 3px solid #8bc34a;
+}
+
+.section-content {
+  padding: 35px 40px;
+  background: #ffffff;
+  position: relative;
+  border-left: 4px solid #1a5f5f;
+}
+
+/* Ajustes específicos para mantener compatibilidad */
+.section .form-grid,
+.section .form-grid-2,
+.section .form-grid-full {
+  margin-bottom: 0;
+}
+
+.section .form-grid:not(:last-child),
+.section .form-grid-2:not(:last-child),
+.section .form-grid-full:not(:last-child) {
+  margin-bottom: 25px;
+}
+
+/* Sección especial para montos */
+.montos-section {
+  border: 2px solid #1a5f5f;
+  box-shadow: 0 4px 6px rgba(26, 95, 95, 0.15), 0 1px 3px rgba(26, 95, 95, 0.1);
+}
+
+.montos-section .section-header {
+  background: linear-gradient(135deg, #1a5f5f 0%, #2c7a7a 100%);
+  border-bottom: 3px solid #8bc34a;
+}
+
+.montos-section .section-content {
+  background: linear-gradient(135deg, #f0fdf4 0%, #ffffff 100%);
+  border-left: 4px solid #1a5f5f;
+}
+
+/* Sección de recursos */
+.recursos-section-content {
+  padding: 30px 40px;
+  background: #ffffff;
+  position: relative;
+  border-left: 4px solid #1a5f5f;
+}
+
+/* Ajuste para el botón de solicitud vinculada */
+.solicitud-vinculada {
+  margin-bottom: 35px;
+}
+
+/* Mejoras adicionales para campos dentro de secciones */
+.section .form-input,
+.section .form-select {
+  border: 2px solid #e5e7eb;
+  background: white;
+  transition: all 0.3s ease;
+}
+
+.section .form-input:focus,
+.section .form-select:focus {
+  border-color: #1a5f5f;
+  box-shadow: 0 0 0 3px rgba(26, 95, 95, 0.15);
+  background: #fafbfc;
+}
+
+.section .readonly-box {
+  background: linear-gradient(135deg, #f9fafb 0%, #f3f4f6 100%);
+  border: 2px solid #e5e7eb;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+/* Tablets grandes y monitores pequeños */
+@media (max-width: 1200px) {
+  .form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .form-container {
+    max-width: 1000px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+
+  .form-content {
+    padding: 0 20px 20px;
+  }
+
+  .form-grid,
+  .form-grid-2 {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .main-text {
+    font-size: 2rem;
+  }
+
+  .form-title {
+    font-size: 1.5rem;
+    margin: 20px 0;
+  }
+
+  .popup-container {
+    width: 95%;
+    max-height: 90vh;
+  }
+
+  .logo-container {
+    padding: 25px;
+  }
+
+  /* Tabla responsive en tablets */
+  .form-table {
+    font-size: 0.85rem;
+  }
+  
+  .form-table th,
+  .form-table td {
+    padding: 8px 6px;
+  }
+  
+  .celda-cantidad input {
+    width: 60px;
+    padding: 4px 6px;
+    font-size: 0.8rem;
+  }
+
+  /* Secciones en tablets */
+  .section {
+    margin-bottom: 20px;
+    border-radius: 10px;
+  }
+
+  .section-header {
+    padding: 15px 25px;
+    font-size: 1rem;
+    letter-spacing: 1px;
+  }
+
+  .section-content {
+    padding: 25px 25px;
+    border-left-width: 3px;
+  }
+
+  .recursos-section-content {
+    padding: 20px 25px;
+    border-left-width: 3px;
+  }
+}
+
+/* Móviles */
+@media (max-width: 480px) {
+  body {
+    padding: 5px;
+  }
+
+  .logo-container {
+    padding: 20px;
+  }
+
+  .main-text {
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+  }
+
+  .form-content {
+    padding: 0 15px 15px;
+  }
+
+  .form-grid,
+  .form-grid-2,
+  .form-grid-full {
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+
+  .form-input,
+  .form-select,
+  .readonly-box {
+    padding: 10px 12px;
+    font-size: 0.95rem;
+  }
+
+  /* Tabla responsive en móviles - MEJORAS PRINCIPALES */
+  .form-table {
+    width: 100%;
+    font-size: 0.75rem;
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  
+  .form-table thead,
+  .form-table tbody,
+  .form-table th,
+  .form-table td,
+  .form-table tr {
+    display: block;
+  }
+  
+  .form-table thead tr {
+    position: absolute;
+    top: -9999px;
+    left: -9999px;
+  }
+  
+  .form-table tr {
+    border: 1px solid #e1e8ed;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    padding: 10px;
+    background: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .form-table td {
+    border: none;
+    border-bottom: 1px solid #eee;
+    position: relative;
+    padding-left: 50% !important;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    white-space: normal;
+  }
+  
+  .form-table td:before {
+    content: attr(data-label) ": ";
+    position: absolute;
+    left: 6px;
+    width: 45%;
+    padding-right: 10px;
+    white-space: nowrap;
+    font-weight: 600;
+    color: #1a5f5f;
+    font-size: 0.7rem;
+  }
+  
+  /* Para las celdas de cantidad ocultas */
+  .form-table td.celda-cantidad[style*="display: none"] {
+    display: none !important;
+    height: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+  }
+  
+  .form-table td.celda-cantidad[style*="display: none"]:before {
+    display: none !important;
+  }
+  
+  .celda-cantidad input {
+    width: 50px;
+    padding: 3px 5px;
+    font-size: 0.75rem;
+  }
+
+  .btn-buscar-recurso {
+    padding: 8px 16px;
+    font-size: 0.85rem;
+  }
+
+  .submit-button {
+    padding: 15px;
+    font-size: 1rem;
+  }
+
+  .popup-header {
+    padding: 15px;
+  }
+
+  .popup-title {
+    font-size: 1.1rem;
+  }
+
+  .search-container {
+    padding: 15px;
+  }
+
+  .recursos-list {
+    padding: 0 15px 15px;
+  }
+
+  .recurso-item {
+    padding: 12px;
+    margin-bottom: 8px;
+  }
+
+  .recurso-nombre {
+    font-size: 0.9rem;
+  }
+
+  .recurso-categoria {
+    font-size: 0.8rem;
+  }
+
+  /* Secciones en móviles */
+  .section {
+    margin-bottom: 15px;
+    border-radius: 8px;
+  }
+
+  .section-header {
+    padding: 12px 20px;
+    font-size: 0.9rem;
+    letter-spacing: 0.8px;
+  }
+
+  .section-content {
+    padding: 20px 20px;
+    border-left-width: 3px;
+  }
+
+  .recursos-section-content {
+    padding: 15px 20px;
+    border-left-width: 3px;
+  }
+
+  .section:hover {
+    transform: none; /* Quitar hover en móviles */
+  }
+}
+
+/* Móviles muy pequeños */
+@media (max-width: 320px) {
+  .main-text {
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+  }
+
+  .form-title {
+    font-size: 1.3rem;
+  }
+
+  .form-input,
+  .form-select,
+  .readonly-box {
+    padding: 8px 10px;
+    font-size: 0.9rem;
+  }
+
+  .form-table {
+    font-size: 0.7rem;
+  }
+  
+  .form-table td {
+    padding-left: 45% !important;
+  }
+  
+  .form-table td:before {
+    width: 40%;
+    font-size: 0.65rem;
+  }
+
+  .celda-cantidad input {
+    width: 45px;
+    padding: 2px 4px;
+    font-size: 0.7rem;
+  }
+
+  .btn-buscar-recurso {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+  }
+
+  .section-header {
+    padding: 10px 15px;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+  }
+
+  .section-content {
+    padding: 15px 15px;
+    border-left-width: 2px;
+  }
+
+  .recursos-section-content {
+    padding: 12px 15px;
+    border-left-width: 2px;
+  }
+}

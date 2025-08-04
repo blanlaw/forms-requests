@@ -1,0 +1,401 @@
+[2025-06-25 14:50:10] <HTML>
+<HEAD>
+<TITLE>Moved Temporarily</TITLE>
+</HEAD>
+<BODY BGCOLOR="#FFFFFF" TEXT="#000000">
+<!-- GSE Default Error -->
+<H1>Moved Temporarily</H1>
+The document has moved <A HREF="https://script.googleusercontent.com/macros/echo?user_content_key=AehSKLhHB5T_kvsxziAwiFYgGjK93W7dhVfdI3Fo9Ex_ElId_hH6hh2wz9cGjnX2AkmkhHAv6EBuRpT3mk7aRpgLRHBeeafrA0O5lVccYIXsi9tPDCBFn1Vmd3iWILzY0ndVrxMy16OJ63ecUk48ugv7N5tEkfLKQf3ccH-29ixwzvhhV4uSzFAE71hJOEkte5lepojt-N0juOdr-q7scSrUVLPJtUxrs6wPCOx1izA6oc0FOmQ9JY9yoyS8g-CGuv5m-Lb9OKbbBxmjDAqYgT76dOvg2jFJTw&amp;lib=Mzj8Z23LilksBZK3os2DWANbD0KRScYky">here</A>.
+</BODY>
+</HTML>
+
+[2025-06-25 14:54:04] <HTML>
+<HEAD>
+<TITLE>Moved Temporarily</TITLE>
+</HEAD>
+<BODY BGCOLOR="#FFFFFF" TEXT="#000000">
+<!-- GSE Default Error -->
+<H1>Moved Temporarily</H1>
+The document has moved <A HREF="https://script.googleusercontent.com/macros/echo?user_content_key=AehSKLi6EJpsW_BeVbJ2i7WQqpErN4DHfVRodaWACOlp-X2rnJgRN4d2u3VnCp_2OQsfa0Sm2vtC7ADOOH-86aReB_Z_pYp7i0ueLHKNNk0W4XOATjRGqVum39dlnBit2dj9sov67-IAoW3xUnsFDiQ9upCRf1MZpeAHuCTNyz2uhqKKO_Qpz4C2oRFYkwRrIyxOKoJ_ZzDBG7HqUyox-_kaWvpF7QTD9kaz33IckLKs62bGTRqZJsqopssvyppKhD2y3cyZsUfzCT-BWo4jTd3QL_2Nl6nv9g&amp;lib=Mzj8Z23LilksBZK3os2DWANbD0KRScYky">here</A>.
+</BODY>
+</HTML>
+
+[2025-06-25 14:56:33] <HTML>
+<HEAD>
+<TITLE>Moved Temporarily</TITLE>
+</HEAD>
+<BODY BGCOLOR="#FFFFFF" TEXT="#000000">
+<!-- GSE Default Error -->
+<H1>Moved Temporarily</H1>
+The document has moved <A HREF="https://script.googleusercontent.com/macros/echo?user_content_key=AehSKLigrw1pa-U9sKaMyXvk5_aeU2EfEsETzhMyqJDLpVHvE7yAQ0KR_kHbajMCMPprMQey9NQUUlxU4W18Rwlp_h_WCwoUKGNbgQ3WVUAgnd8LwSPvvdrS49tHGyguvhNGlg3P3pC5SnebgMZBLH-n0rIJ2-A5eXsv809qGJDVA9aX6If9isPAdmg-koPjcTeuOGPlBlTN28Cu6oE95UScSgsBId3cbTYiPp3rdTFe4SNZYwRa4Vfm0-qa7g9mDdoDVh9xJrXGw9ef0r-Q-eLnmEcyl5wB8g&amp;lib=Mzj8Z23LilksBZK3os2DWANbD0KRScYky">here</A>.
+</BODY>
+</HTML>
+
+[2025-06-25 14:58:24] {"success":true,"log":"{\n  \"recurso\": \"test\",\n  \"auth\": \"GLopez\",\n  \"solicitante\": \"Ivan  Ramirez Guillen\",\n  \"tipo\": \"OS\",\n  \"proyecto\": \"Vitain\",\n  \"monto_cotizado\": \"365\",\n  \"numero_doc\": \"72407911\",\n  \"area\": \"Proyectos\",\n  \"monto_pagar\": \"365\",\n  \"moneda\": \"PEN\",\n  \"socio_nego\": \"IVAN MANUEL RAMIREZ GUILLEN\",\n  \"comprobante\": \"Factura\",\n  \"link_bitrix\": \"test\"\n}","message":"Registro completado con éxito"}
+[2025-06-25 15:04:02] {"success":true,"log":"{\n  \"numero_doc\": \"72407911\",\n  \"socio_nego\": \"IVAN MANUEL RAMIREZ GUILLEN\",\n  \"proyecto\": \"Vitain\",\n  \"solicitante\": \"Ivan  Ramirez Guillen\",\n  \"area\": \"Marketing\",\n  \"monto_cotizado\": \"123\",\n  \"link_bitrix\": \"test\",\n  \"moneda\": \"PEN\",\n  \"monto_pagar\": \"123\",\n  \"auth\": \"GLopez\",\n  \"recurso\": \"test\",\n  \"tipo\": \"OS\",\n  \"comprobante\": \"Factura\"\n}","message":"Registro completado con éxito"}
+[2025-06-25 15:23:36] 📥 Datos recibidos:
+{
+  "socio_nego": "",
+  "tipo": "OS",
+  "proyecto": "Vitain",
+  "monto_pagar": "123",
+  "area": "Marketing",
+  "comprobante": "RHE",
+  "numero_doc": "72407911",
+  "solicitante": "Ivan  Ramirez Guillen",
+  "moneda": "PEN",
+  "monto_cotizado": "123",
+  "link_bitrix": "test",
+  "auth": "GLopez",
+  "recurso": "tste"
+}
+[2025-06-25 15:23:36] ✅ Insertado en hoja 'recepcion'
+[2025-06-25 15:23:36] ✅ Insertado en hoja 'Ordenes' fila 18
+[2025-06-25 15:23:36] ✅ Insertado en hoja autorizador 'Glopez' fila 9
+[2025-06-25 15:25:29] 📥 Datos recibidos:
+{
+  "comprobante": "Recibo INT",
+  "solicitante": "Ivan  Ramirez Guillen",
+  "numero_doc": "20609957469",
+  "auth": "GLopez",
+  "moneda": "PEN",
+  "area": "Marketing",
+  "proyecto": "Calamo",
+  "socio_nego": "VWF CONSULTORIA DE PROYECTOS E.I.R.L.",
+  "tipo": "OC",
+  "monto_pagar": "123",
+  "link_bitrix": "testlimk",
+  "monto_cotizado": "123",
+  "recurso": "test"
+}
+[2025-06-25 15:25:29] ✅ Insertado en hoja 'recepcion'
+[2025-06-25 15:25:29] ✅ Insertado en hoja 'Ordenes' fila 19
+[2025-06-25 15:25:29] ✅ Insertado en hoja autorizador 'Glopez' fila 10
+[2025-06-25 15:42:43] 📥 Datos recibidos:
+{
+  "socio_nego": "IVAN MANUEL RAMIREZ GUILLEN",
+  "area": "Proyectos",
+  "tipo": "OS",
+  "link_bitrix": "testlink",
+  "monto_pagar": "123",
+  "solicitante": "Ivan  Ramirez Guillen",
+  "comprobante": "Recibo SP",
+  "numero_doc": "72407911",
+  "monto_cotizado": "123",
+  "moneda": "PEN",
+  "proyecto": "Calamo",
+  "recurso": "test",
+  "auth": "GLopez"
+}
+[2025-06-25 15:42:43] ✅ Insertado en hoja 'recepcion'
+[2025-06-25 15:42:43] ✅ Insertado en hoja 'Ordenes' fila 20
+[2025-06-25 15:42:43] ✅ Insertado en hoja autorizador 'Glopez' fila 11
+[2025-06-25 16:42:02] 📥 Datos recibidos:
+{
+  "proyecto": "Calamo",
+  "solicitante": "Ivan  Ramirez Guillen",
+  "moneda": "PEN",
+  "monto_pagar": "1253.21",
+  "comprobante": "Recibo SP",
+  "numero_doc": "72407911",
+  "recurso": "test",
+  "tipo": "OS",
+  "area": "Marketing",
+  "monto_cotizado": "153.32",
+  "auth": "GLopez",
+  "socio_nego": "IVAN MANUEL RAMIREZ GUILLEN",
+  "link_bitrix": "test"
+}
+[2025-06-25 16:42:02] ✅ Insertado en hoja 'recepcion'
+[2025-06-25 16:42:02] ✅ Insertado en hoja 'Ordenes' fila 21
+[2025-06-25 16:42:02] ✅ Insertado en hoja autorizador 'Glopez' fila 12
+[2025-06-27 16:52:33] ⚠️ No se recibieron logs desde Apps Script.
+[2025-06-27 16:53:54] ⚠️ No se recibieron logs desde Apps Script.
+[2025-06-27 17:00:50] ⚠️ No se recibieron logs desde Apps Script.
+[2025-06-27 17:04:38] ❌ Error cURL: Operation timed out after 10001 milliseconds with 0 bytes received
+[2025-06-27 17:06:10] 📥 Datos recibidos:
+{
+  "monto_pagar": "123",
+  "proyecto": "Nitoa 4",
+  "numero_doc": "72407911",
+  "socio_nego": "IVAN MANUEL RAMIREZ GUILLEN",
+  "tipo": "OC",
+  "comprobante": "Factura",
+  "monto_cotizado": "123",
+  "recurso": "test",
+  "area": "Postventa",
+  "link_bitrix": "test",
+  "moneda": "PEN",
+  "solicitante": "Ivan  Ramirez Guillen",
+  "auth": "GLopez"
+}
+[2025-06-27 17:06:10] ✅ Insertado en hoja 'recepcion'
+[2025-06-27 17:06:10] ✅ Insertado en hoja 'Ordenes' fila 34
+[2025-06-27 17:06:10] ✅ Insertado en hoja autorizador 'Glopez' fila 14
+[2025-06-27 17:11:11] 📥 Datos recibidos:
+{
+  "monto_cotizado": "1500",
+  "solicitante": "Rudy Cabrera Pfari",
+  "recurso": "desarrollo",
+  "monto_pagar": "500",
+  "comprobante": "RHE",
+  "socio_nego": "RUDY SUNY CABRERA PFARI",
+  "auth": "GLopez",
+  "tipo": "OS",
+  "area": "TI",
+  "moneda": "PEN",
+  "link_bitrix": "grupolopezcrm.com",
+  "numero_doc": "47181099",
+  "proyecto": "Intower"
+}
+[2025-06-27 17:11:11] ✅ Insertado en hoja 'recepcion'
+[2025-06-27 17:11:11] ✅ Insertado en hoja 'Ordenes' fila 36
+[2025-06-27 17:11:11] ✅ Insertado en hoja autorizador 'Glopez' fila 15
+[2025-06-27 17:20:25] 📥 Datos recibidos:
+{
+  "auth": "GLopez",
+  "area": "TI",
+  "tipo": "OC",
+  "recurso": "desarrollo1",
+  "comprobante": "RHE",
+  "monto_pagar": "6000",
+  "link_bitrix": "grupolopezcrm1.com",
+  "monto_cotizado": "5000",
+  "proyecto": "Intower",
+  "socio_nego": "CABRERA PFARI RUDY SUNY",
+  "moneda": "PEN",
+  "solicitante": "Rudy Cabrera Pfari",
+  "numero_doc": "10471810997"
+}
+[2025-06-27 17:20:25] ✅ Insertado en hoja 'recepcion'
+[2025-06-27 17:20:25] ✅ Insertado en hoja 'Ordenes' fila 39
+[2025-06-27 17:20:25] ✅ Insertado en hoja autorizador 'Glopez' fila 16
+[2025-06-27 17:20:36] 📥 Datos recibidos:
+{
+  "recurso": "desarrollo1",
+  "monto_pagar": "6000",
+  "monto_cotizado": "5000",
+  "proyecto": "Intower",
+  "numero_doc": "10471810997",
+  "moneda": "PEN",
+  "link_bitrix": "grupolopezcrm1.com",
+  "tipo": "OC",
+  "auth": "GLopez",
+  "area": "TI",
+  "comprobante": "RHE",
+  "solicitante": "Rudy Cabrera Pfari",
+  "socio_nego": "CABRERA PFARI RUDY SUNY"
+}
+[2025-06-27 17:20:36] ✅ Insertado en hoja 'recepcion'
+[2025-06-27 17:20:36] ✅ Insertado en hoja 'Ordenes' fila 40
+[2025-06-27 17:20:36] ✅ Insertado en hoja autorizador 'Glopez' fila 17
+[2025-06-27 17:20:48] 📥 Datos recibidos:
+{
+  "socio_nego": "CABRERA PFARI RUDY SUNY",
+  "moneda": "PEN",
+  "proyecto": "Intower",
+  "numero_doc": "10471810997",
+  "monto_cotizado": "5000",
+  "recurso": "desarrollo1",
+  "tipo": "OC",
+  "link_bitrix": "grupolopezcrm1.com",
+  "auth": "GLopez",
+  "area": "TI",
+  "solicitante": "Rudy Cabrera Pfari",
+  "monto_pagar": "6000",
+  "comprobante": "RHE"
+}
+[2025-06-27 17:20:48] ✅ Insertado en hoja 'recepcion'
+[2025-06-27 17:20:48] ✅ Insertado en hoja 'Ordenes' fila 41
+[2025-06-27 17:20:48] ✅ Insertado en hoja autorizador 'Glopez' fila 18
+[2025-06-27 17:20:59] 📥 Datos recibidos:
+{
+  "comprobante": "RHE",
+  "area": "TI",
+  "moneda": "PEN",
+  "recurso": "desarrollo1",
+  "tipo": "OC",
+  "monto_pagar": "6000",
+  "proyecto": "Intower",
+  "monto_cotizado": "5000",
+  "link_bitrix": "grupolopezcrm1.com",
+  "solicitante": "Rudy Cabrera Pfari",
+  "auth": "GLopez",
+  "socio_nego": "CABRERA PFARI RUDY SUNY",
+  "numero_doc": "10471810997"
+}
+[2025-06-27 17:20:59] ✅ Insertado en hoja 'recepcion'
+[2025-06-27 17:20:59] ✅ Insertado en hoja 'Ordenes' fila 42
+[2025-06-27 17:20:59] ✅ Insertado en hoja autorizador 'Glopez' fila 19
+[2025-06-27 17:21:14] 📥 Datos recibidos:
+{
+  "numero_doc": "10471810997",
+  "area": "TI",
+  "moneda": "PEN",
+  "solicitante": "Rudy Cabrera Pfari",
+  "comprobante": "RHE",
+  "tipo": "OC",
+  "monto_cotizado": "5000",
+  "proyecto": "Intower",
+  "recurso": "desarrollo1",
+  "socio_nego": "CABRERA PFARI RUDY SUNY",
+  "link_bitrix": "grupolopezcrm1.com",
+  "auth": "GLopez",
+  "monto_pagar": "6000"
+}
+[2025-06-27 17:21:14] ✅ Insertado en hoja 'recepcion'
+[2025-06-27 17:21:14] ✅ Insertado en hoja 'Ordenes' fila 43
+[2025-06-27 17:21:14] ✅ Insertado en hoja autorizador 'Glopez' fila 20
+[2025-06-27 17:21:24] 📥 Datos recibidos:
+{
+  "monto_pagar": "6000",
+  "auth": "GLopez",
+  "moneda": "PEN",
+  "numero_doc": "10471810997",
+  "link_bitrix": "grupolopezcrm1.com",
+  "monto_cotizado": "5000",
+  "tipo": "OC",
+  "proyecto": "Intower",
+  "solicitante": "Rudy Cabrera Pfari",
+  "recurso": "desarrollo1",
+  "comprobante": "RHE",
+  "socio_nego": "CABRERA PFARI RUDY SUNY",
+  "area": "TI"
+}
+[2025-06-27 17:21:24] ✅ Insertado en hoja 'recepcion'
+[2025-06-27 17:21:24] ✅ Insertado en hoja 'Ordenes' fila 44
+[2025-06-27 17:21:24] ✅ Insertado en hoja autorizador 'Glopez' fila 21
+[2025-06-27 17:21:35] 📥 Datos recibidos:
+{
+  "link_bitrix": "grupolopezcrm1.com",
+  "socio_nego": "CABRERA PFARI RUDY SUNY",
+  "proyecto": "Intower",
+  "solicitante": "Rudy Cabrera Pfari",
+  "tipo": "OC",
+  "moneda": "PEN",
+  "comprobante": "RHE",
+  "recurso": "desarrollo1",
+  "monto_cotizado": "5000",
+  "monto_pagar": "6000",
+  "area": "TI",
+  "auth": "GLopez",
+  "numero_doc": "10471810997"
+}
+[2025-06-27 17:21:35] ✅ Insertado en hoja 'recepcion'
+[2025-06-27 17:21:35] ✅ Insertado en hoja 'Ordenes' fila 45
+[2025-06-27 17:21:35] ✅ Insertado en hoja autorizador 'Glopez' fila 22
+[2025-06-27 17:21:49] 📥 Datos recibidos:
+{
+  "monto_pagar": "6000",
+  "socio_nego": "CABRERA PFARI RUDY SUNY",
+  "link_bitrix": "grupolopezcrm1.com",
+  "solicitante": "Rudy Cabrera Pfari",
+  "proyecto": "Intower",
+  "tipo": "OC",
+  "area": "TI",
+  "numero_doc": "10471810997",
+  "monto_cotizado": "5000",
+  "recurso": "desarrollo1",
+  "comprobante": "RHE",
+  "moneda": "PEN",
+  "auth": "GLopez"
+}
+[2025-06-27 17:21:49] ✅ Insertado en hoja 'recepcion'
+[2025-06-27 17:21:49] ✅ Insertado en hoja 'Ordenes' fila 46
+[2025-06-27 17:21:49] ✅ Insertado en hoja autorizador 'Glopez' fila 23
+[2025-06-27 17:22:00] 📥 Datos recibidos:
+{
+  "monto_pagar": "6000",
+  "monto_cotizado": "5000",
+  "recurso": "desarrollo1",
+  "comprobante": "RHE",
+  "solicitante": "Rudy Cabrera Pfari",
+  "auth": "GLopez",
+  "proyecto": "Intower",
+  "numero_doc": "10471810997",
+  "moneda": "PEN",
+  "tipo": "OC",
+  "link_bitrix": "grupolopezcrm1.com",
+  "socio_nego": "CABRERA PFARI RUDY SUNY",
+  "area": "TI"
+}
+[2025-06-27 17:22:00] ✅ Insertado en hoja 'recepcion'
+[2025-06-27 17:22:00] ✅ Insertado en hoja 'Ordenes' fila 47
+[2025-06-27 17:22:00] ✅ Insertado en hoja autorizador 'Glopez' fila 24
+[2025-06-27 17:22:13] 📥 Datos recibidos:
+{
+  "monto_pagar": "6000",
+  "auth": "GLopez",
+  "socio_nego": "CABRERA PFARI RUDY SUNY",
+  "recurso": "desarrollo1",
+  "solicitante": "Rudy Cabrera Pfari",
+  "tipo": "OC",
+  "comprobante": "RHE",
+  "numero_doc": "10471810997",
+  "link_bitrix": "grupolopezcrm1.com",
+  "area": "TI",
+  "moneda": "PEN",
+  "monto_cotizado": "5000",
+  "proyecto": "Intower"
+}
+[2025-06-27 17:22:13] ✅ Insertado en hoja 'recepcion'
+[2025-06-27 17:22:13] ✅ Insertado en hoja 'Ordenes' fila 48
+[2025-06-27 17:22:13] ✅ Insertado en hoja autorizador 'Glopez' fila 25
+[2025-06-27 17:37:06] 📥 Datos recibidos:
+{
+  "recurso": "test",
+  "socio_nego": "IVAN MANUEL RAMIREZ GUILLEN",
+  "comprobante": "Factura",
+  "numero_doc": "72407911",
+  "auth": "GLopez",
+  "monto_cotizado": "1000",
+  "proyecto": "Libitum",
+  "monto_pagar": "100",
+  "tipo": "OS",
+  "solicitante": "Ivan  Ramirez Guillen",
+  "moneda": "PEN",
+  "area": "Marketing",
+  "link_bitrix": "link"
+}
+[2025-06-27 17:37:06] ✅ Insertado en hoja 'recepcion'
+[2025-06-27 17:37:06] ✅ Insertado en hoja 'Ordenes' fila 49
+[2025-06-27 17:37:06] ✅ Insertado en hoja autorizador 'Glopez' fila 26
+[2025-06-28 08:57:17] 📥 Datos recibidos:
+{
+  "auth": "GLopez",
+  "monto_pagar": "1",
+  "link_bitrix": "test",
+  "socio_nego": "IVAN MANUEL RAMIREZ GUILLEN",
+  "monto_cotizado": "123",
+  "moneda": "PEN",
+  "proyecto": "Intower",
+  "tipo": "OC",
+  "area": "Marketing",
+  "recurso": "test",
+  "comprobante": "Factura",
+  "numero_doc": "72407911",
+  "solicitante": "Ivan  Ramirez Guillen"
+}
+[2025-06-28 08:57:17] ✅ Insertado en hoja 'recepcion'
+[2025-06-28 08:57:17] ✅ Insertado en hoja 'Ordenes' fila 50
+[2025-06-28 08:57:17] ✅ Insertado en hoja autorizador 'Glopez' fila 27
+[2025-06-28 11:28:55] 📥 Datos recibidos:
+{
+  "tipo": "OC",
+  "comprobante": "Factura",
+  "area": "Marketing",
+  "solicitante": "Ivan  Ramirez Guillen",
+  "moneda": "PEN",
+  "monto_pagar": "15",
+  "numero_doc": "72407911",
+  "socio_nego": "IVAN MANUEL RAMIREZ GUILLEN",
+  "auth": "GLopez",
+  "proyecto": "Calamo",
+  "recurso": "test",
+  "monto_cotizado": "100",
+  "link_bitrix": "teslink.com"
+}
+[2025-06-28 11:28:55] ✅ Insertado en hoja 'recepcion'
+[2025-06-28 11:28:55] ✅ Insertado en hoja 'Ordenes' fila 51
+[2025-06-28 11:28:55] ✅ Insertado en hoja autorizador 'Glopez' fila 28
+[2025-06-30 16:15:31] ❌ Error cURL: Operation timed out after 15000 milliseconds with 0 bytes received
